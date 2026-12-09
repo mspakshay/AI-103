@@ -6,7 +6,7 @@ from azure.identity import DefaultAzureCredential
 # Loads variables from .env into the environment
 load_dotenv()
 
-PROJECT_ENDPOINT=os.getenv("PROJECT_ENDPOINT") #"https://atayshete-93-5752-resource.services.ai.azure.com/api/projects/atayshete-93-5752"
+PROJECT_ENDPOINT=os.getenv("PROJECT_ENDPOINT") 
 AGENT_NAME="Web-Search-Lab-Agent"
 
 client=AIProjectClient(
