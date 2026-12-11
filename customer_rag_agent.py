@@ -6,6 +6,7 @@ from azure.ai.projects.models import PromptAgentDefinition
 
 load_dotenv()
 PROJECT_ENDPOINT = os.getenv("PROJECT_ENDPOINT")
+agent_name=os.getenv("RAG_AGENT_NAME")
 
 SYSTEM_PROMPT = """
 You are a customer support assistant for CloudXeus Technology Services.
@@ -28,9 +29,9 @@ project = AIProjectClient(
 )
 
 agent = project.agents.create_version(
-    agent_name="customer-support-rag-agent",
+    agent_name=agent_name,
     definition=PromptAgentDefinition(
-        model="gpt-5.4",
+        model="gpt-4.1-mini",
         instructions=SYSTEM_PROMPT,
     ),
 )
